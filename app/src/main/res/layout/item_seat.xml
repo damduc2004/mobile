@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardSeat"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:layout_margin="4dp"
+    app:cardBackgroundColor="@color/cinema_surface_soft"
+    app:cardCornerRadius="6dp"
+    app:strokeColor="@color/cinema_primary"
+    app:strokeWidth="0dp">
+
+    <TextView
+        android:id="@+id/tvSeatNumber"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:textColor="@color/cinema_text_primary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+</com.google.android.material.card.MaterialCardView>

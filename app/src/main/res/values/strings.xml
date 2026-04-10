@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">CinemaHub</string>
+    <string name="login_title">Chào mừng đến CinemaHub</string>
+    <string name="login_subtitle">Đăng nhập để đặt vé phim online</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_register">Đăng ký nhanh</string>
+    <string name="movie_list">Phim đang chiếu</string>
+    <string name="my_tickets">Vé của tôi</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="book_ticket">Đặt vé ngay</string>
+    <string name="select_showtime">Chọn suất chiếu</string>
+    <string name="quantity">Số lượng</string>
+    <string name="empty_tickets">Bạn chưa có vé nào. Hãy đặt vé đầu tiên!</string>
+    <string name="reminder_channel_name">Nhắc giờ chiếu</string>
+    <string name="reminder_channel_desc">Thông báo nhắc trước giờ chiếu phim</string>
+    <string name="push_channel_name">Thông báo từ hệ thống</string>
+    <string name="push_channel_desc">Thông báo FCM từ Firebase</string>
+    <string name="notification_title">Sắp đến giờ xem phim</string>
+    <string name="notification_content">%1$s tại %2$s bắt đầu sau ít phút nữa.</string>
+    <string name="price_format">%1$,d VND</string>
+    <string name="movie_meta">%1$s • %2$d phút • %.1f/10</string>
+    <string name="btn_refresh">Tải lại</string>
+    <string name="btn_back">Trở về</string>
+</resources>

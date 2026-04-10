@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="cinema_bg">#10131A</color>
+    <color name="cinema_surface">#1A2130</color>
+    <color name="cinema_surface_soft">#232D41</color>
+    <color name="cinema_primary">#FFB703</color>
+    <color name="cinema_primary_dark">#E09D00</color>
+    <color name="cinema_accent">#F94144</color>
+    <color name="cinema_text_primary">#F4F7FF</color>
+    <color name="cinema_text_secondary">#B8C1D9</color>
+    <color name="cinema_success">#58D68D</color>
+</resources>
